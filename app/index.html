@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Atlas — National Statistics Explorer</title>
+  <meta name="description" content="Population, output, jobs, prices and life expectancy for the United States, China, Japan, Germany and India, from the World Bank.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap head-row">
+      <a class="brand" href="#/"><span class="brand-mark">A</span> Atlas <em>National Statistics Explorer</em></a>
+      <nav id="nav" aria-label="Main">
+        <a data-nav="home" href="#/">Home</a>
+        <a data-nav="compare" href="#/compare">Compare</a>
+        <a data-nav="rankings" href="#/rankings">Rankings</a>
+        <a data-nav="about" href="#/about">About</a>
+      </nav>
+    </div>
+  </header>
+  <main id="app" class="wrap"></main>
+  <footer class="site-foot">
+    <div class="wrap">
+      <p><strong>Atlas</strong> — five countries: <span id="foot-countries"></span>.</p>
+      <p>Figures: World Bank, World Development Indicators (CC BY 4.0), accessed November 2026. Population, GDP, GDP per capita, GDP (PPP), unemployment, inflation and GDP growth are 2024; life expectancy is 2023. The whole site is static files and works offline.</p>
+      <p><a href="#/">Home</a> · <a href="#/compare">Compare</a> · <a href="#/rankings">Rankings</a> · <a href="#/about">About &amp; sources</a></p>
+    </div>
+  </footer>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
